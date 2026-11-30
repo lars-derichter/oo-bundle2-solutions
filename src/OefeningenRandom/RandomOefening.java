@@ -14,8 +14,9 @@ public class RandomOefening {
 
   // 2. Methode bij oefening 2: genereert een random getal van minimum
   // tem. maximum: minMax(5, 10) moet 5, 6, 7, 8, 9 of 10 terug geven
+  // dus nextInt(6) + 5 -> nextInt(max - min + 1) + 5
   public int genereerMinMax(int min, int max) {
-
+    return r.nextInt(max - min + 1) + min;
   }
 
 }
