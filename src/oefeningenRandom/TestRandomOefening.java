@@ -1,4 +1,4 @@
-package OefeningenRandom;
+package oefeningenRandom;
 
 public class TestRandomOefening {
   static void main(String[] args) {

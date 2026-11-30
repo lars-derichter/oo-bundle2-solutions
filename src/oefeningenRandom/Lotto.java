@@ -1,4 +1,4 @@
-package OefeningenRandom;
+package oefeningenRandom;
 
 import java.util.ArrayList;
 import java.util.Random;
